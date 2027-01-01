@@ -1,0 +1,153 @@
+############################################################
+#                                                          #
+#                   BedWars 团队升级配置                   #
+#                                                          #
+############################################################
+
+npc-name: "&b&l团队升级"
+
+upgrades:
+  sharpness:
+    name: "&c锋利附魔"
+    icon: IRON_SWORD
+    slot: 10
+    max-level: 1
+    tiers:
+      1:
+        cost: 4
+        currency: DIAMOND
+        desc: "&7己方所有成员的剑将永久获得"
+        desc2: "&c锋利 I &7附魔！"
+  protection:
+    name: "&a盔甲强化"
+    icon: IRON_CHESTPLATE
+    slot: 11
+    max-level: 4
+    tiers:
+      1:
+        cost: 2
+        currency: DIAMOND
+        desc: "&7己方所有成员的盔甲将永久获得"
+        desc2: "&a保护 I &7附魔！"
+      2:
+        cost: 4
+        currency: DIAMOND
+        desc: "&7己方所有成员的盔甲将永久获得"
+        desc2: "&a保护 II &7附魔！"
+      3:
+        cost: 8
+        currency: DIAMOND
+        desc: "&7己方所有成员的盔甲将永久获得"
+        desc2: "&a保护 III &7附魔！"
+      4:
+        cost: 16
+        currency: DIAMOND
+        desc: "&7己方所有成员的盔甲将永久获得"
+        desc2: "&a保护 IV &7附魔！"
+  haste:
+    name: "&e疯狂矿工"
+    icon: GOLDEN_PICKAXE
+    slot: 12
+    max-level: 2
+    tiers:
+      1:
+        cost: 2
+        currency: DIAMOND
+        desc: "&7己方所有成员将永久拥有&e急迫 I &7效果！"
+      2:
+        cost: 4
+        currency: DIAMOND
+        desc: "&7己方所有成员将永久拥有&e急迫 II &7效果！"
+  forge:
+    name: "&d铁锻炉"
+    icon: FURNACE
+    slot: 13
+    max-level: 4
+    tiers:
+      1:
+        cost: 2
+        currency: DIAMOND
+        desc: "&7将&f铁锭&7和&6金锭&7的生成速度"
+        desc2: "&7提高&a50%&7！"
+      2:
+        cost: 4
+        currency: DIAMOND
+        desc: "&7将&f铁锭&7和&6金锭&7的生成速度"
+        desc2: "&7提高&a100%&7！"
+      3:
+        cost: 6
+        currency: DIAMOND
+        desc: "&7在你的基地中生成&2绿宝石&7！"
+      4:
+        cost: 8
+        currency: DIAMOND
+        desc: "&7将&b所有资源&7的生成速度"
+        desc2: "&7提高&a200%&7！"
+  heal_pool:
+    name: "&b治愈池"
+    icon: BEACON
+    slot: 14
+    max-level: 1
+    tiers:
+      1:
+        cost: 1
+        currency: DIAMOND
+        desc: "&7基地附近的队伍成员将获得"
+        desc2: "&7生命恢复效果！"
+  dragon:
+    name: "&6末影龙增益"
+    icon: DRAGON_EGG
+    slot: 15
+    max-level: 1
+    tiers:
+      1:
+        cost: 5
+        currency: DIAMOND
+        desc: "&7你的队伍在绝杀模式中将拥有"
+        desc2: "&62条末影龙&7，而不是1条！"
+  traps:
+    name: "&c这是个陷阱！"
+    icon: LEATHER
+    slot: 16
+    max-level: 1
+    tiers:
+      1:
+        cost: 1
+        currency: DIAMOND
+        desc: "&7点击为你的基地购买陷阱！"
+
+trap-settings:
+  base-cost: 1
+  increment-cost: 1
+  currency: DIAMOND
+  queue-limit: 3
+
+trap-types:
+  blindness:
+    name: "&c失明陷阱"
+    icon: TRIPWIRE_HOOK
+    slot: 10
+    desc: "&7造成&8失明&7与&8缓慢&7效果，"
+    desc2: "&7持续&e8秒&7。"
+    effect: "BLINDNESS:8:1,SLOW:8:1"
+  counter_offensive:
+    name: "&c反击陷阱"
+    icon: FEATHER
+    slot: 11
+    desc: "&7赋予基地附近的队友&a速度 II &7效果，"
+    desc2: "&7持续&e15秒&7。"
+    effect: "SPEED:15:2"
+  alarm:
+    name: "&c报警陷阱"
+    icon: REDSTONE_TORCH
+    slot: 12
+    desc: "&7显示&f&l隐身&7的玩家，"
+    desc2: "&7并向你的队伍发出警报。"
+    effect: "ALARM"
+  miner_fatigue:
+    name: "&c挖掘疲劳陷阱"
+    icon: IRON_PICKAXE
+    slot: 13
+    desc: "&7对进入基地的敌人造成&8挖掘疲劳&7效果，"
+    desc2: "&7持续&e10秒&7。"
+    effect: "SLOW_DIGGING:10:1"

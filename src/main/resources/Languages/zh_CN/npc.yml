@@ -1,0 +1,69 @@
+############################################################
+#                                                          #
+#                   BedWars NPC 配置                       #
+#                                                          #
+############################################################
+
+# 全局 NPC 设置
+settings:
+  # “注视玩家（LookClose）”效果的转向速度
+  look-speed: 5.0
+
+# NPC 类型及其配置
+# 格式：
+#   <type-key>:
+#     title: "顶部标题"
+#     description: "底部说明"
+#     entity-type: "PLAYER" 或 "VILLAGER"
+#     skin: "皮肤名称"（仅对 PLAYER 有效，尝试从网络或 Citizens 缓存加载）
+#     mode: "SOLO"（可选，映射到大厅加入时的场地模式）
+
+types:
+  # 游戏内 NPC（经典 Hypixel 风格：带悬浮字的村民）
+  # 注意：Citizens 村民支持显示名称，但底部说明可能需要全息文字插件支持。
+  shop:
+    title: "&b&l物品商店"
+    description: "&e&l点击打开"
+    entity-type: "VILLAGER"
+    skin: ""
+    
+  upgrades:
+    title: "&b&l团队升级"
+    description: "&e&l点击打开"
+    entity-type: "VILLAGER"
+    skin: ""
+
+  # 大厅匹配加入 NPC
+  solo:
+    title: "&a&l单人模式"
+    description: "&e&l点击游玩"
+    entity-type: "PLAYER"
+    skin: "Steve"
+    mode: "SOLO"
+    
+  duo:
+    title: "&a&l双人模式"
+    description: "&e&l点击游玩"
+    entity-type: "PLAYER"
+    skin: "Alex"
+    mode: "DUO"
+
+  trio:
+    title: "&a&l3v3v3v3"
+    description: "&e&l点击游玩"
+    entity-type: "PLAYER"
+    skin: "TrioSkin"
+    mode: "TRIO"
+
+  quad:
+    title: "&a&l4v4v4v4"
+    description: "&e&l点击游玩"
+    entity-type: "PLAYER"
+    skin: "QuadSkin"
+    mode: "SQUAD"
+
+  play:
+    title: "&a&l起床战争"
+    description: "&e&l点击游玩"
+    entity-type: "PLAYER"
+    skin: "Steve"
