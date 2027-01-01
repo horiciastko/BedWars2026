@@ -1,0 +1,568 @@
+############################################################
+#                                                          #
+#                   BedWars 物品商店配置                   #
+#                                                          #
+############################################################
+
+# 可选物品字段：
+# shop_name：商店界面中显示的名称
+# inventory_name：物品栏中显示的名称
+
+shop-title: "&8物品商店"
+
+categories:
+  quick_buy:
+    name: "&a快速购买"
+    slot: 0
+    icon: NETHER_STAR
+  blocks:
+    name: "&a方块"
+    slot: 1
+    icon: TERRACOTTA
+  melee:
+    name: "&a近战武器"
+    slot: 2
+    icon: GOLDEN_SWORD
+  armor:
+    name: "&a盔甲"
+    slot: 3
+    icon: CHAINMAIL_BOOTS
+  tools:
+    name: "&a工具"
+    slot: 4
+    icon: STONE_PICKAXE
+  ranged:
+    name: "&a远程武器"
+    slot: 5
+    icon: BOW
+  potions:
+    name: "&a药水"
+    slot: 6
+    icon: BREWING_STAND
+  utility:
+    name: "&a实用道具"
+    slot: 7
+    icon: TNT
+
+sections:
+  quick_buy:
+    items:
+      wool:
+        material: WHITE_WOOL
+        name: "&f羊毛"
+        amount: 16
+        cost: 4
+        currency: IRON_INGOT
+        slot: 19
+        lore:
+          - "&7用于搭桥与快速防御基地的"
+          - "&7基础方块。"
+      stone_sword:
+        material: STONE_SWORD
+        name: "&f石剑"
+        amount: 1
+        cost: 10
+        currency: IRON_INGOT
+        slot: 20
+        lore:
+          - "&7游戏前期可靠的近战武器。"
+      chainmail:
+        material: CHAINMAIL_BOOTS
+        name: "&f永久锁链盔甲"
+        amount: 1
+        cost: 40
+        currency: IRON_INGOT
+        slot: 21
+        lore:
+          - "&7更强的防护效果，并持续"
+          - "&7至本局游戏结束。"
+      gapple:
+        material: GOLDEN_APPLE
+        name: "&e金苹果"
+        amount: 1
+        cost: 3
+        currency: GOLD_INGOT
+        slot: 22
+        lore:
+          - "&7战斗中用于快速回血与"
+          - "&7紧急续航。"
+      bow:
+        material: BOW
+        name: "&f弓"
+        amount: 1
+        cost: 12
+        currency: GOLD_INGOT
+        slot: 23
+        lore:
+          - "&7将敌人牵制在安全距离之外。"
+      speed:
+        material: POTION
+        potion_type: SPEED
+        shop_name: "&f速度 II 药水（45秒）"
+        inventory_name: "&f迅捷药水（速度 II）"
+        amount: 1
+        cost: 1
+        currency: EMERALD
+        slot: 24
+        lore:
+          - "&7大幅提升移动速度，"
+          - "&7灵活绕开或追击对手。"
+      tnt:
+        material: TNT
+        name: "&cTNT"
+        amount: 1
+        cost: 4
+        currency: GOLD_INGOT
+        slot: 25
+        lore:
+          - "&7炸毁敌方基地防线的"
+          - "&7绝佳利器。"
+      wood:
+        material: OAK_PLANKS
+        name: "&f橡木木板"
+        amount: 16
+        cost: 4
+        currency: GOLD_INGOT
+        slot: 28
+        lore:
+          - "&7坚固的建筑方块，能够"
+          - "&7有效抵御火球爆炸。"
+      iron_sword:
+        material: IRON_SWORD
+        name: "&f铁剑"
+        amount: 1
+        cost: 7
+        currency: GOLD_INGOT
+        slot: 29
+        lore:
+          - "&7更高伤害，适合正面交锋。"
+      iron_armor:
+        material: IRON_BOOTS
+        name: "&f永久铁盔甲"
+        amount: 1
+        cost: 12
+        currency: GOLD_INGOT
+        slot: 30
+        lore:
+          - "&7更厚重的防护，助你应对"
+          - "&7激烈的战斗。"
+      shears:
+        material: SHEARS
+        name: "&f永久剪刀"
+        amount: 1
+        cost: 20
+        currency: IRON_INGOT
+        slot: 31
+        lore:
+          - "&7非常适合快速破坏敌方"
+          - "&7羊毛与搭桥方块。"
+      arrows:
+        material: ARROW
+        name: "&f箭"
+        amount: 8
+        cost: 2
+        currency: GOLD_INGOT
+        slot: 32
+        lore:
+          - "&7用于弓的弹药。"
+      jump:
+        material: POTION
+        potion_type: JUMP
+        shop_name: "&f跳跃提升 V 药水（45秒）"
+        inventory_name: "&f跳跃药水（跳跃提升 V）"
+        amount: 1
+        cost: 1
+        currency: EMERALD
+        slot: 33
+        lore:
+          - "&7轻松跃过敌方高墙与防线。"
+      water_bucket:
+        material: WATER_BUCKET
+        name: "&b水桶"
+        amount: 1
+        cost: 3
+        currency: GOLD_INGOT
+        slot: 34
+        lore:
+          - "&7延缓敌人进攻速度，"
+          - "&7并可防止摔落伤害。"
+
+  blocks:
+    items:
+      wool:
+        material: WHITE_WOOL
+        name: "&f羊毛"
+        amount: 16
+        cost: 4
+        currency: IRON_INGOT
+        slot: 19
+        lore:
+          - "&7基础建筑方块。"
+      clay:
+        material: TERRACOTTA
+        name: "&f硬化黏土"
+        amount: 16
+        cost: 12
+        currency: IRON_INGOT
+        slot: 20
+        lore:
+          - "&7用于保卫床的基础方块。"
+      glass:
+        material: GLASS
+        name: "&f防爆玻璃"
+        amount: 4
+        cost: 12
+        currency: IRON_INGOT
+        slot: 21
+        lore:
+          - "&7完全免疫 TNT 爆炸！"
+      end_stone:
+        material: END_STONE
+        name: "&f末地石"
+        amount: 16
+        cost: 24
+        currency: IRON_INGOT
+        slot: 22
+        lore:
+          - "&7没有合适工具时非常难以破坏。"
+      ladders:
+        material: LADDER
+        name: "&f梯子"
+        amount: 16
+        cost: 4
+        currency: IRON_INGOT
+        slot: 23
+        lore:
+          - "&7垂直攀爬工具，亦可防止摔伤。"
+      wood:
+        material: OAK_PLANKS
+        name: "&f橡木木板"
+        amount: 16
+        cost: 4
+        currency: GOLD_INGOT
+        slot: 24
+        lore:
+          - "&7优质的保床与结构防御方块。"
+      obsidian:
+        material: OBSIDIAN
+        name: "&f黑曜石"
+        amount: 4
+        cost: 4
+        currency: EMERALD
+        slot: 25
+        lore:
+          - "&7终极保床方块。"
+          - "&7需要钻石镐才能破坏。"
+  
+  melee:
+    items:
+      stone_sword:
+        material: STONE_SWORD
+        name: "&f石剑"
+        amount: 1
+        cost: 10
+        currency: IRON_INGOT
+        slot: 19
+        lore:
+          - "&7足以应对前期速攻。"
+      iron_sword:
+        material: IRON_SWORD
+        name: "&f铁剑"
+        amount: 1
+        cost: 7
+        currency: GOLD_INGOT
+        slot: 20
+        lore:
+          - "&7显著提升近战伤害。"
+      diamond_sword:
+        material: DIAMOND_SWORD
+        name: "&b钻石剑"
+        amount: 1
+        cost: 4
+        currency: EMERALD
+        slot: 21
+        lore:
+          - "&7近战输出的巅峰武器。"
+      kb_stick:
+        material: STICK
+        name: "&f击退棒"
+        amount: 1
+        cost: 10
+        currency: GOLD_INGOT
+        slot: 22
+        enchantments:
+          KNOCKBACK: 1
+        lore:
+          - "&7将你的敌人击入虚空。"
+
+  armor:
+    items:
+      chainmail:
+        material: CHAINMAIL_BOOTS
+        name: "&f永久锁链盔甲"
+        amount: 1
+        cost: 40
+        currency: IRON_INGOT
+        slot: 19
+        lore:
+          - "&7强化防护效果。"
+      iron:
+        material: IRON_BOOTS
+        name: "&f永久铁盔甲"
+        amount: 1
+        cost: 12
+        currency: GOLD_INGOT
+        slot: 20
+        lore:
+          - "&7大幅提升生存能力。"
+      diamond:
+        material: DIAMOND_BOOTS
+        name: "&b永久钻石盔甲"
+        amount: 1
+        cost: 6
+        currency: EMERALD
+        slot: 21
+        lore:
+          - "&7顶级防御装备。"
+
+  tools:
+    items:
+      shears:
+        material: SHEARS
+        name: "&f永久剪刀"
+        amount: 1
+        cost: 20
+        currency: IRON_INGOT
+        slot: 19
+        lore:
+          - "&7快速剪开羊毛防线与桥梁。"
+      pickaxe:
+        name: "&f镐（%tier%阶）"
+        slot: 20
+        tiers:
+          1:
+            material: WOODEN_PICKAXE
+            name: "&f木镐"
+            cost: 10
+            currency: IRON_INGOT
+            enchantments:
+              DIG_SPEED: 1
+            lore:
+              - "&7效率 I"
+          2:
+            material: STONE_PICKAXE
+            name: "&f石镐"
+            cost: 10
+            currency: IRON_INGOT
+            enchantments:
+              DIG_SPEED: 1
+            lore:
+              - "&7效率 I"
+          3:
+            material: IRON_PICKAXE
+            name: "&f铁镐"
+            cost: 3
+            currency: GOLD_INGOT
+            enchantments:
+              DIG_SPEED: 2
+            lore:
+              - "&7效率 II"
+          4:
+            material: DIAMOND_PICKAXE
+            name: "&b钻石镐"
+            cost: 6
+            currency: GOLD_INGOT
+            enchantments:
+              DIG_SPEED: 3
+            lore:
+              - "&7效率 III"
+      axe:
+        name: "&f斧（%tier%阶）"
+        slot: 21
+        tiers:
+          1:
+            material: WOODEN_AXE
+            name: "&f木斧"
+            cost: 10
+            currency: IRON_INGOT
+            enchantments:
+              DIG_SPEED: 1
+            lore:
+              - "&7效率 I"
+          2:
+            material: STONE_AXE
+            name: "&f石斧"
+            cost: 10
+            currency: IRON_INGOT
+            enchantments:
+              DIG_SPEED: 1
+            lore:
+              - "&7效率 I"
+          3:
+            material: IRON_AXE
+            name: "&f铁斧"
+            cost: 3
+            currency: GOLD_INGOT
+            enchantments:
+              DIG_SPEED: 2
+            lore:
+              - "&7效率 II"
+          4:
+            material: DIAMOND_AXE
+            name: "&b钻石斧"
+            cost: 6
+            currency: GOLD_INGOT
+            enchantments:
+              DIG_SPEED: 3
+            lore:
+              - "&7效率 III"
+
+  ranged:
+    items:
+      arrows:
+        material: ARROW
+        name: "&f箭"
+        amount: 8
+        cost: 2
+        currency: GOLD_INGOT
+        slot: 19
+      bow:
+        material: BOW
+        name: "&f弓"
+        amount: 1
+        cost: 12
+        currency: GOLD_INGOT
+        slot: 20
+      power_bow:
+        material: BOW
+        name: "&b弓（力量 I）"
+        amount: 1
+        cost: 24
+        currency: GOLD_INGOT
+        slot: 21
+        enchantments:
+          ARROW_DAMAGE: 1
+      punch_bow:
+        material: BOW
+        name: "&5弓（力量 I，冲击 I）"
+        amount: 1
+        cost: 6
+        currency: EMERALD
+        slot: 22
+        enchantments:
+          ARROW_DAMAGE: 1
+          ARROW_KNOCKBACK: 1
+
+  potions:
+    items:
+      speed:
+        material: POTION
+        potion_type: SPEED
+        shop_name: "&f速度 II 药水（45秒）"
+        inventory_name: "&f迅捷药水（速度 II）"
+        amount: 1
+        cost: 1
+        currency: EMERALD
+        slot: 19
+      jump:
+        material: POTION
+        potion_type: JUMP
+        shop_name: "&f跳跃提升 V 药水（45秒）"
+        inventory_name: "&f跳跃药水（跳跃提升 V）"
+        amount: 1
+        cost: 1
+        currency: EMERALD
+        slot: 20
+      invisibility:
+        material: POTION
+        potion_type: INVISIBILITY
+        shop_name: "&f隐身药水（30秒）"
+        inventory_name: "&f隐身药水"
+        amount: 1
+        cost: 2
+        currency: EMERALD
+        slot: 21
+
+  utility:
+    items:
+      gapple:
+        material: GOLDEN_APPLE
+        name: "&e金苹果"
+        amount: 1
+        cost: 3
+        currency: GOLD_INGOT
+        slot: 19
+      bedbug:
+        material: SNOWBALL
+        name: "&c床虱"
+        amount: 1
+        cost: 40
+        currency: IRON_INGOT
+        slot: 20
+      dream_defender:
+        material: POLAR_BEAR_SPAWN_EGG
+        name: "&b梦境守护者"
+        amount: 1
+        cost: 120
+        currency: IRON_INGOT
+        slot: 21
+      fireball:
+        material: FIRE_CHARGE
+        name: "&6火球"
+        amount: 1
+        cost: 40
+        currency: IRON_INGOT
+        slot: 22
+      tnt:
+        material: TNT
+        name: "&cTNT"
+        amount: 1
+        cost: 4
+        currency: GOLD_INGOT
+        slot: 23
+      ender_pearl:
+        material: ENDER_PEARL
+        name: "&5末影珍珠"
+        amount: 1
+        cost: 4
+        currency: EMERALD
+        slot: 24
+      tracker:
+        material: COMPASS
+        name: "&f玩家追踪器"
+        amount: 1
+        cost: 2
+        currency: EMERALD
+        slot: 25
+        lore:
+          - "&7右键点击以追踪"
+          - "&7距离最近的敌人！"
+      bridge_egg:
+        material: EGG
+        name: "&f搭桥蛋"
+        amount: 1
+        cost: 3
+        currency: EMERALD
+        slot: 28
+      milk:
+        material: MILK_BUCKET
+        name: "&f魔法牛奶"
+        amount: 1
+        cost: 4
+        currency: GOLD_INGOT
+        slot: 29
+      sponge:
+        material: SPONGE
+        shop_name: "&e海绵（x4）"
+        inventory_name: "&e海绵"
+        amount: 4
+        cost: 3
+        currency: GOLD_INGOT
+        slot: 30
+      tower:
+        material: CHEST
+        name: "&f速建塔"
+        amount: 1
+        cost: 24
+        currency: IRON_INGOT
+        slot: 31
